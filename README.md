@@ -1,8 +1,15 @@
 # NoSlopSkills
 
-\<p align="center">   \<strong>Less AI slop. More actual skill.\</strong>   \<br />   A curated collection of practical AI agent skills for better work, cleaner output, and reliable execution. \</p>
+<p align="center">
+  <strong>Less AI slop. More actual skill.</strong><br />
+  A curated collection of practical AI agent skills for better work, cleaner output, and reliable execution.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Open%20Source-MIT-green?style=flat-square](https://img.shields.io/badge/Open%20Source-MIT-green?style=flat-square)" alt="MIT License" />   \<img src="[https://img.shields.io/badge/AI%20Agents-Skills-blue?style=flat-square](https://img.shields.io/badge/AI%20Agents-Skills-blue?style=flat-square)" alt="AI Agent Skills" />   \<img src="[https://img.shields.io/badge/Made%20for-Developers-black?style=flat-square](https://img.shields.io/badge/Made%20for-Developers-black?style=flat-square)" alt="Made for Developers" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Open%20Source-MIT-green?style=flat-square" alt="MIT License" />
+  <img src="https://img.shields.io/badge/AI%20Agents-Skills-blue?style=flat-square" alt="AI Agent Skills" />
+  <img src="https://img.shields.io/badge/Made%20for-Developers-black?style=flat-square" alt="Made for Developers" />
+</p>
 
 ---
 
@@ -18,14 +25,14 @@ Just practical skills built for real-world execution.
 
 ## Why NoSlopSkills?
 
-| Principle           | What it means                                  |
-| ------------------- | ---------------------------------------------- |
-| 🎯 **Precision**    | Clear instructions with measurable outcomes.   |
-| ⚡ **Efficiency**    | Minimal context usage and unnecessary steps.   |
-| 🧠 **Practicality** | Real workflows, not generic prompt templates.  |
-| 🔓 **Open**         | Reusable and accessible to everyone.           |
-| 🔧 **Portable**     | Tool-agnostic wherever possible.               |
-| ✨ **Quality**       | Useful output over impressive-sounding output. |
+| Principle | What it means |
+| --- | --- |
+| 🎯 **Precision** | Clear instructions with measurable outcomes. |
+| ⚡ **Efficiency** | Minimal context usage and unnecessary steps. |
+| 🧠 **Practicality** | Real workflows, not generic prompt templates. |
+| 🔓 **Open** | Reusable and accessible to everyone. |
+| 🔧 **Portable** | Tool-agnostic wherever possible. |
+| ✨ **Quality** | Useful output over impressive-sounding output. |
 
 ## Skills
 
@@ -99,8 +106,7 @@ Released under the [MIT License](LICENSE).
 
 ---
 
-\<p align="center">
-&#x20; Built with intention by \<a href="[https://amansagar.in](https://amansagar.in)">Aman Sagar\</a>.
-&#x20; \<br />
-&#x20; \<sub>Less noise. More signal.\</sub>
-\</p>
+<p align="center">
+  Built with intention by <a href="https://amansagar.in">Aman Sagar</a>.<br />
+  <sub>Less noise. More signal.</sub>
+</p>
