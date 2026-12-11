@@ -29,9 +29,28 @@ Just practical skills built for real-world execution.
 
 ## Skills
 
-A growing collection of reusable skills for AI-powered workflows.
+| Skill | Purpose |
+| --- | --- |
+| [aman-sagar-design-rules](skills/aman-sagar-design-rules/SKILL.md) | Build and audit restrained product UI, preserve existing behavior, and check accessibility and responsive layouts. Includes optional Caveman, i-have-adhd, RTK, Context Mode, code discipline, session continuity, and retrieval guidance. |
 
-> 🚧 Skill directory and categories are being built. Contributions are welcome.
+### Install and invoke
+
+```bash
+npx skills add https://github.com/AmanSagar0607/NoSlopSkills --skill aman-sagar-design-rules
+```
+
+In Codex, invoke the installed skill with:
+
+```text
+$aman-sagar-design-rules Improve this settings screen while preserving its behavior.
+$aman-sagar-design-rules Audit this dashboard; report findings without editing.
+```
+
+For Claude Code, Cursor, or agents without a compatible skill loader, ask the agent to read `skills/aman-sagar-design-rules/SKILL.md` and follow its relevant references. Optional work modes are instructions, not bundled tool installations.
+
+### References and provenance
+
+The skill uses original rules based on Aman Sagar's supplied design brief. Research references: [LeoStehlik/no-slop-ui](https://github.com/LeoStehlik/no-slop-ui) for UI guardrails and review structure, [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) for preserving meaning while removing writing filler, and its [UI Skills listing](https://www.ui-skills.com/skills/petergyang/no-ai-slop). Their skill content is not copied or bundled. The optional work modes are local interpretations of the requested topics, not claims of compatibility with third-party products.
 
 ## Design Principles
 
