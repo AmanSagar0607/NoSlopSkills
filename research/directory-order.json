@@ -1,0 +1,607 @@
+{
+  "source_url": "https://www.ui-skills.com/skills",
+  "research_date": "2026-12-11",
+  "capture_method": "Web reader default document skill-link sequence; first100 without reordering",
+  "entries": [
+    {
+      "position": 1,
+      "name": "accessibility",
+      "author": "addyosmani",
+      "index_link_id": 22
+    },
+    {
+      "position": 2,
+      "name": "accessibility-compliance",
+      "author": "wshobson",
+      "index_link_id": 23
+    },
+    {
+      "position": 3,
+      "name": "accessibility-diff",
+      "author": "AccessLint",
+      "index_link_id": 24
+    },
+    {
+      "position": 4,
+      "name": "accessibility-scan",
+      "author": "AccessLint",
+      "index_link_id": 25
+    },
+    {
+      "position": 5,
+      "name": "accessible-animation",
+      "author": "iart-ai",
+      "index_link_id": 26
+    },
+    {
+      "position": 6,
+      "name": "adapt",
+      "author": "pbakaus",
+      "index_link_id": 27
+    },
+    {
+      "position": 7,
+      "name": "add-mouse-driven-orbit",
+      "author": "MengTo",
+      "index_link_id": 28
+    },
+    {
+      "position": 8,
+      "name": "add-shader-cursor-trail",
+      "author": "MengTo",
+      "index_link_id": 29
+    },
+    {
+      "position": 9,
+      "name": "agency-grid-layout-minimal",
+      "author": "MengTo",
+      "index_link_id": 30
+    },
+    {
+      "position": 10,
+      "name": "agent-browser",
+      "author": "vercel-labs",
+      "index_link_id": 31
+    },
+    {
+      "position": 11,
+      "name": "agent-skill",
+      "author": "coldteadotai",
+      "index_link_id": 32
+    },
+    {
+      "position": 12,
+      "name": "relationship-design",
+      "author": "bencium",
+      "index_link_id": 33
+    },
+    {
+      "position": 13,
+      "name": "ai-lights",
+      "author": "arla6ka",
+      "index_link_id": 34
+    },
+    {
+      "position": 14,
+      "name": "alignment",
+      "author": "raphaelsalaja",
+      "index_link_id": 35
+    },
+    {
+      "position": 15,
+      "name": "ambient-section-particles",
+      "author": "MengTo",
+      "index_link_id": 36
+    },
+    {
+      "position": 16,
+      "name": "anatomy",
+      "author": "wheresryan22",
+      "index_link_id": 37
+    },
+    {
+      "position": 17,
+      "name": "anatomy-asset",
+      "author": "Teddarific",
+      "index_link_id": 38
+    },
+    {
+      "position": 18,
+      "name": "animate",
+      "author": "emilkowalski",
+      "index_link_id": 39
+    },
+    {
+      "position": 19,
+      "name": "animate",
+      "author": "pbakaus",
+      "index_link_id": 40
+    },
+    {
+      "position": 20,
+      "name": "animate",
+      "author": "raphaelsalaja",
+      "index_link_id": 41
+    },
+    {
+      "position": 21,
+      "name": "animate-3d-construction",
+      "author": "MengTo",
+      "index_link_id": 42
+    },
+    {
+      "position": 22,
+      "name": "animate-expo",
+      "author": "emilkowalski",
+      "index_link_id": 43
+    },
+    {
+      "position": 23,
+      "name": "animate-ink-landscapes",
+      "author": "MengTo",
+      "index_link_id": 44
+    },
+    {
+      "position": 24,
+      "name": "animate-procedural-birds",
+      "author": "MengTo",
+      "index_link_id": 45
+    },
+    {
+      "position": 25,
+      "name": "animate-ui",
+      "author": "PrototyperAI",
+      "index_link_id": 46
+    },
+    {
+      "position": 26,
+      "name": "animated-sprites",
+      "author": "elithrar",
+      "index_link_id": 47
+    },
+    {
+      "position": 27,
+      "name": "animation-on-scroll",
+      "author": "MengTo",
+      "index_link_id": 48
+    },
+    {
+      "position": 28,
+      "name": "animation-performance",
+      "author": "emilkowalski",
+      "index_link_id": 49
+    },
+    {
+      "position": 29,
+      "name": "animation-systems",
+      "author": "MengTo",
+      "index_link_id": 50
+    },
+    {
+      "position": 30,
+      "name": "animation-vocabulary",
+      "author": "emilkowalski",
+      "index_link_id": 51
+    },
+    {
+      "position": 31,
+      "name": "antfu",
+      "author": "antfu",
+      "index_link_id": 52
+    },
+    {
+      "position": 32,
+      "name": "antfu-design",
+      "author": "antfu",
+      "index_link_id": 53
+    },
+    {
+      "position": 33,
+      "name": "anti-ai-slop-writing",
+      "author": "jalaalrd",
+      "index_link_id": 54
+    },
+    {
+      "position": 34,
+      "name": "anti-slop",
+      "author": "elithrar",
+      "index_link_id": 55
+    },
+    {
+      "position": 35,
+      "name": "api-and-interface-design",
+      "author": "addyosmani",
+      "index_link_id": 56
+    },
+    {
+      "position": 36,
+      "name": "apple-design",
+      "author": "dickwu",
+      "index_link_id": 57
+    },
+    {
+      "position": 37,
+      "name": "apple-design",
+      "author": "emilkowalski",
+      "index_link_id": 58
+    },
+    {
+      "position": 38,
+      "name": "apple-hig",
+      "author": "justinwetch",
+      "index_link_id": 59
+    },
+    {
+      "position": 39,
+      "name": "apple-web-app",
+      "author": "joe-bell",
+      "index_link_id": 60
+    },
+    {
+      "position": 40,
+      "name": "appllama-app-design-skill",
+      "author": "Appllama",
+      "index_link_id": 61
+    },
+    {
+      "position": 41,
+      "name": "appllama-usage",
+      "author": "Appllama",
+      "index_link_id": 62
+    },
+    {
+      "position": 42,
+      "name": "apply-design-system",
+      "author": "edenspiekermann",
+      "index_link_id": 63
+    },
+    {
+      "position": 43,
+      "name": "archify",
+      "author": "tt-a1i",
+      "index_link_id": 64
+    },
+    {
+      "position": 44,
+      "name": "archify-review",
+      "author": "tt-a1i",
+      "index_link_id": 65
+    },
+    {
+      "position": 45,
+      "name": "article-prompts-to-skills",
+      "author": "MengTo",
+      "index_link_id": 66
+    },
+    {
+      "position": 46,
+      "name": "ascii-animation",
+      "author": "iart-ai",
+      "index_link_id": 67
+    },
+    {
+      "position": 47,
+      "name": "ascii-diorama",
+      "author": "JDhruv14",
+      "index_link_id": 68
+    },
+    {
+      "position": 48,
+      "name": "ask-matt",
+      "author": "mattpocock",
+      "index_link_id": 69
+    },
+    {
+      "position": 49,
+      "name": "ask-sonner",
+      "author": "emilkowalski",
+      "index_link_id": 70
+    },
+    {
+      "position": 50,
+      "name": "atmosphere-background",
+      "author": "MengTo",
+      "index_link_id": 71
+    },
+    {
+      "position": 51,
+      "name": "audit",
+      "author": "pbakaus",
+      "index_link_id": 72
+    },
+    {
+      "position": 52,
+      "name": "audit",
+      "author": "raphaelsalaja",
+      "index_link_id": 73
+    },
+    {
+      "position": 53,
+      "name": "audit-ai-design-slop",
+      "author": "MengTo",
+      "index_link_id": 74
+    },
+    {
+      "position": 54,
+      "name": "audit-and-fix",
+      "author": "AccessLint",
+      "index_link_id": 75
+    },
+    {
+      "position": 55,
+      "name": "audit-design-system",
+      "author": "edenspiekermann",
+      "index_link_id": 76
+    },
+    {
+      "position": 56,
+      "name": "audit-reference-originality",
+      "author": "MengTo",
+      "index_link_id": 77
+    },
+    {
+      "position": 57,
+      "name": "audit-verify-explain-grade-5",
+      "author": "MengTo",
+      "index_link_id": 78
+    },
+    {
+      "position": 58,
+      "name": "aura-asset-images",
+      "author": "MengTo",
+      "index_link_id": 79
+    },
+    {
+      "position": 59,
+      "name": "author-game-levels",
+      "author": "MengTo",
+      "index_link_id": 80
+    },
+    {
+      "position": 60,
+      "name": "avatar",
+      "author": "raphaelsalaja",
+      "index_link_id": 81
+    },
+    {
+      "position": 61,
+      "name": "awwwards-design-md",
+      "author": "INSANE0777",
+      "index_link_id": 82
+    },
+    {
+      "position": 62,
+      "name": "awwwards-inspiration",
+      "author": "INSANE0777",
+      "index_link_id": 83
+    },
+    {
+      "position": 63,
+      "name": "awwwards-motion-study",
+      "author": "INSANE0777",
+      "index_link_id": 84
+    },
+    {
+      "position": 64,
+      "name": "awwwards-section-loop",
+      "author": "INSANE0777",
+      "index_link_id": 85
+    },
+    {
+      "position": 65,
+      "name": "background-grid-webgl",
+      "author": "MengTo",
+      "index_link_id": 86
+    },
+    {
+      "position": 66,
+      "name": "badge-trail",
+      "author": "arla6ka",
+      "index_link_id": 87
+    },
+    {
+      "position": 67,
+      "name": "balise-affinity",
+      "author": "mrstev3n",
+      "index_link_id": 88
+    },
+    {
+      "position": 68,
+      "name": "balise-affinity-mcp",
+      "author": "mrstev3n",
+      "index_link_id": 89
+    },
+    {
+      "position": 69,
+      "name": "balise-brand-naming",
+      "author": "mrstev3n",
+      "index_link_id": 90
+    },
+    {
+      "position": 70,
+      "name": "balise-content-test",
+      "author": "mrstev3n",
+      "index_link_id": 91
+    },
+    {
+      "position": 71,
+      "name": "balise-design-system",
+      "author": "mrstev3n",
+      "index_link_id": 92
+    },
+    {
+      "position": 72,
+      "name": "balise-handoff",
+      "author": "mrstev3n",
+      "index_link_id": 93
+    },
+    {
+      "position": 73,
+      "name": "balise-idea",
+      "author": "mrstev3n",
+      "index_link_id": 94
+    },
+    {
+      "position": 74,
+      "name": "balise-motion-graphic",
+      "author": "mrstev3n",
+      "index_link_id": 95
+    },
+    {
+      "position": 75,
+      "name": "balise-trustworthy-flows",
+      "author": "mrstev3n",
+      "index_link_id": 96
+    },
+    {
+      "position": 76,
+      "name": "balise-ui-states",
+      "author": "mrstev3n",
+      "index_link_id": 97
+    },
+    {
+      "position": 77,
+      "name": "balise-ux-writing",
+      "author": "mrstev3n",
+      "index_link_id": 98
+    },
+    {
+      "position": 78,
+      "name": "balise-visual-references",
+      "author": "mrstev3n",
+      "index_link_id": 99
+    },
+    {
+      "position": 79,
+      "name": "balise-webmotion",
+      "author": "mrstev3n",
+      "index_link_id": 100
+    },
+    {
+      "position": 80,
+      "name": "banner-design",
+      "author": "nextlevelbuilder",
+      "index_link_id": 101
+    },
+    {
+      "position": 81,
+      "name": "baseline-ui",
+      "author": "ibelick",
+      "index_link_id": 102
+    },
+    {
+      "position": 82,
+      "name": "beam-glow-states",
+      "author": "MengTo",
+      "index_link_id": 103
+    },
+    {
+      "position": 83,
+      "name": "beautiful-shadows",
+      "author": "MengTo",
+      "index_link_id": 104
+    },
+    {
+      "position": 84,
+      "name": "bencium-controlled-ux-designer",
+      "author": "bencium",
+      "index_link_id": 105
+    },
+    {
+      "position": 85,
+      "name": "bencium-impact-designer",
+      "author": "bencium",
+      "index_link_id": 106
+    },
+    {
+      "position": 86,
+      "name": "bencium-innovative-ux-designer",
+      "author": "bencium",
+      "index_link_id": 107
+    },
+    {
+      "position": 87,
+      "name": "best-practices",
+      "author": "addyosmani",
+      "index_link_id": 108
+    },
+    {
+      "position": 88,
+      "name": "better-accessibility",
+      "author": "jakubkrehel",
+      "index_link_id": 109
+    },
+    {
+      "position": 89,
+      "name": "better-colors",
+      "author": "jakubkrehel",
+      "index_link_id": 110
+    },
+    {
+      "position": 90,
+      "name": "better-interface",
+      "author": "jakubkrehel",
+      "index_link_id": 111
+    },
+    {
+      "position": 91,
+      "name": "better-layout",
+      "author": "jakubkrehel",
+      "index_link_id": 112
+    },
+    {
+      "position": 92,
+      "name": "better-motion",
+      "author": "jakubkrehel",
+      "index_link_id": 113
+    },
+    {
+      "position": 93,
+      "name": "better-typography",
+      "author": "jakubkrehel",
+      "index_link_id": 114
+    },
+    {
+      "position": 94,
+      "name": "better-ui",
+      "author": "jakubkrehel",
+      "index_link_id": 115
+    },
+    {
+      "position": 95,
+      "name": "better-writing",
+      "author": "jakubkrehel",
+      "index_link_id": 116
+    },
+    {
+      "position": 96,
+      "name": "blank-page",
+      "author": "StewdioAI",
+      "index_link_id": 117
+    },
+    {
+      "position": 97,
+      "name": "blue-cloudy-clean-modern",
+      "author": "MengTo",
+      "index_link_id": 118
+    },
+    {
+      "position": 98,
+      "name": "blue-laser-clean-glass-layout",
+      "author": "MengTo",
+      "index_link_id": 119
+    },
+    {
+      "position": 99,
+      "name": "blueprint-animation",
+      "author": "moguzbulbul",
+      "index_link_id": 120
+    },
+    {
+      "position": 100,
+      "name": "blur-glow",
+      "author": "arla6ka",
+      "index_link_id": 121
+    }
+  ]
+}

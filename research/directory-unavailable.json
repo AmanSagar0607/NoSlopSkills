@@ -1,0 +1,26 @@
+[
+  {
+    "position": 52,
+    "description": "Review a change against this interface collection and return one ranked report.",
+    "description_provenance": "Default directory listing; detail page unavailable",
+    "skill_url": "https://www.ui-skills.com/skills/raphaelsalaja/audit"
+  },
+  {
+    "position": 66,
+    "description": "Builds a DOM pointer trail that drops tiny uppercase monospace badges of design terms behind the cursor, each on a slowly walking hue, slamming in from behind the direction of travel, holding with a faint wobble and flicking out rotated, never overlapping, with a ghost cursor that draws the trail when nobody is pointing. Use when someone asks for a cursor trail, a mouse trail of tags or labels, a playful hover effect on a hero, or stickers that follow the pointer.",
+    "description_provenance": "Default directory listing; detail page unavailable",
+    "skill_url": "https://www.ui-skills.com/skills/arla6ka/badge-trail"
+  },
+  {
+    "position": 67,
+    "description": "Audit Affinity documents: object choices, text modes, non-destructive edits, overlays, and production setup.",
+    "description_provenance": "Default directory listing; detail page unavailable",
+    "skill_url": "https://www.ui-skills.com/skills/mrstev3n/balise-affinity"
+  },
+  {
+    "position": 73,
+    "description": "Keep an exportable visual trace of opportunities, experiments, and decisions without treating the canvas as the source of truth.",
+    "description_provenance": "Default directory listing; detail page unavailable",
+    "skill_url": "https://www.ui-skills.com/skills/mrstev3n/balise-idea"
+  }
+]

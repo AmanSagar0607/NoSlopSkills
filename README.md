@@ -15,13 +15,9 @@
 
 ## What is NoSlopSkills?
 
-AI agents are only as useful as the instructions, workflows, and skills behind them.
+**NoSlopSkills** provides focused instructions for building and reviewing software with AI coding agents. Each skill defines its scope, workflow, verification, and reporting. Detailed guidance loads only when needed.
 
-**NoSlopSkills** is an open-source collection of carefully crafted agent skills designed to help AI tools produce precise, consistent, and genuinely useful results.
-
-No bloated instructions. No generic AI-generated advice. No unnecessary complexity.
-
-Just practical skills built for real-world execution.
+This is an open-source project, and contributions are welcome: new focused skills, improvements to existing workflows, evaluation results, documentation fixes, and source/license corrections. Start with [Contributing](#contributing) or [open an issue](https://github.com/AmanSagar0607/NoSlopSkills/issues).
 
 ## Why NoSlopSkills?
 
@@ -38,22 +34,77 @@ Just practical skills built for real-world execution.
 
 | Skill | Purpose |
 | --- | --- |
-| [aman-sagar-design-rules](skills/aman-sagar-design-rules/SKILL.md) | Build and audit restrained product UI, preserve existing behavior, and check accessibility and responsive layouts. Includes optional Caveman, i-have-adhd, RTK, Context Mode, code discipline, session continuity, and retrieval guidance. |
+| [aman-sagar-design-rules](skills/aman-sagar-design-rules/SKILL.md) | Create, improve, or audit product UI while preserving behavior. Check accessibility and rendered mobile, tablet, and desktop layouts. |
+| [evidence-first-debugging](skills/evidence-first-debugging/SKILL.md) | Reproduce a software bug, trace its cause, make a focused correction, and verify the original symptom and neighboring cases. |
+| [product-engineering-orchestrator](skills/product-engineering-orchestrator/SKILL.md) | Select a proportional workflow and connect requirements, implementation, and verification. |
+| [product-requirements](skills/product-requirements/SKILL.md) | Turn rough ideas into evidence-backed scope, acceptance criteria, and a feasible handoff. |
+| [backend-data-integrity](skills/backend-data-integrity/SKILL.md) | Preserve API contracts and data invariants across server rules, schema changes, retries, and concurrent writes. |
+| [application-security-review](skills/application-security-review/SKILL.md) | Review relevant trust boundaries and security controls with evidence and focused negative tests. |
+| [release-readiness](skills/release-readiness/SKILL.md) | Assess actual quality/test evidence, migrations, recovery, and operational prerequisites before release. |
 
 ### Install and invoke
 
 ```bash
-npx skills add https://github.com/AmanSagar0607/NoSlopSkills --skill aman-sagar-design-rules
+npx skills add https://github.com/AmanSagar0607/NoSlopSkills --skill aman-sagar-design-rules -a codex
 ```
 
-In Codex, invoke the installed skill with:
+To install the full published collection:
+
+```bash
+npx skills add https://github.com/AmanSagar0607/NoSlopSkills --skill '*' -a codex
+```
+
+To try changes from a local checkout:
+
+```bash
+npx skills add ./ --skill '*' -a codex
+```
+
+The Skills CLI supports project-local installation by default and global installation with `-g`; see its [installation reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add) for current runtime requirements and options.
+
+In Codex, invoke an installed skill with:
 
 ```text
 $aman-sagar-design-rules Improve this settings screen while preserving its behavior.
 $aman-sagar-design-rules Audit this dashboard; report findings without editing.
+$evidence-first-debugging Fix duplicate saves when the network response is slow.
+$product-engineering-orchestrator Plan and implement tenant-scoped invoice exports.
+$application-security-review Review authorization for this API; do not edit.
+$release-readiness Assess this change for release; do not deploy.
 ```
 
-For Claude Code, Cursor, or agents without a compatible skill loader, ask the agent to read `skills/aman-sagar-design-rules/SKILL.md` and follow its relevant references. Optional work modes are instructions, not bundled tool installations.
+These are Markdown Agent Skills, not runtime integrations. The Skills CLI documents Codex, Claude Code, and Cursor as installation targets; behavior in those clients has not been independently tested here. For an agent without a compatible loader, ask it to read the relevant `SKILL.md` and follow its referenced guidance.
+
+The design skill includes optional Caveman, i-have-adhd, RTK, Context Mode, code discipline, session continuity, and retrieval guidance. These are operating instructions, not bundled tools or standalone skills.
+
+For Modulify-like component styling, see the [rendered design study](research/modulify-design-study.md) and the skill's optional [Modulify-inspired direction](skills/aman-sagar-design-rules/references/modulify-inspired.md). This is original guidance, not a bundled Modulify template or component library.
+
+For a technical/editorial aesthetic and scene-based animation, see the [Norrvik study](research/norrvik-design-motion-study.md) and [optional Norrvik-inspired rules](skills/aman-sagar-design-rules/references/norrvik-inspired.md), including pause, scroll, and static-fallback checks.
+
+### Evaluation and maintenance
+
+- [Design evaluation](skills/aman-sagar-design-rules/evals/eval.md): five core scenarios covering creation, focused polish, tables, forms, and landing pages.
+- [Debugging evaluation](skills/evidence-first-debugging/evals/eval.md): reproduction, regression, and unavailable-environment cases.
+- [Research and selection matrix](docs/skill-discovery.md): reviewed candidates, overlap, dependencies, and decisions.
+- [Production audit](docs/production-audit.md): findings, validation evidence, and remaining limitations.
+- [Phase 8 audit](docs/phase-8-audit.md): current collection checks and remaining release gates.
+- [Engineering workflow](docs/engineering-workflow.md): which skill to use at each relevant SDLC stage.
+
+### First-100 research catalogue
+
+The [research catalogue](research/ui-skills-top-100.md) and [JSON data](research/ui-skills-top-100.json) preserve the first 100 entries in the UI Skills directory's default order. These are listed positions, not verified quality ranks. The catalogue records 96 accessible detail pages and 99 original source entrypoints, with gaps explicit. Research decisions: 0 ADOPT, 20 ADAPT, 51 REFERENCE, 29 SKIP.
+
+The 100 researched entries are **not** 100 installed skills. Only the seven skills above are integrated. See the [integration and attribution map](research/integration-map.md). All local instruction content is original; no upstream skill files or assets were copied. Restricted or unverified redistribution terms remain research-only.
+
+Evaluation definitions are not proof of successful agent runs. See the audit for the checks actually performed.
+
+For offline repository checks (Python with PyYAML available):
+
+```bash
+python scripts/validate_repository.py
+```
+
+The skills themselves require no Python runtime; the scripts are maintainer tooling.
 
 ### References and provenance
 
@@ -82,15 +133,38 @@ Explore the skills directory and use the skills supported by your AI agent.
 
 ## Contributing
 
-Have a skill that makes AI agents genuinely better?
+Contributors of all experience levels are welcome. Good first contributions include fixing broken references, clarifying an activation boundary, adding a realistic failure case, or reporting what happened when you used a skill on an actual task.
 
-Contributions are welcome.
+### Propose a change
 
-1. Create a focused, reusable skill.
-2. Keep instructions concise and actionable.
-3. Include examples where they improve clarity.
-4. Avoid tool-specific dependencies unless necessary.
-5. Submit a pull request.
+Check [existing issues](https://github.com/AmanSagar0607/NoSlopSkills/issues) and the skill list before proposing an addition. For a substantial new workflow, open an issue describing the problem, intended user/task, overlap with existing skills, and how its benefit could be verified. Small fixes can go straight to a pull request.
+
+### Make a contribution
+
+1. Fork this repository, clone your fork, and create a branch for one focused change.
+2. Follow the existing `skills/<skill-name>/SKILL.md` structure. Include valid `name` and `description` metadata, clear activation/exclusions, actionable instructions, practical examples, and `evals/eval.md` with observable success and failure criteria.
+3. Keep the entrypoint concise. Put conditional detail in linked references; reuse existing guidance and avoid overlapping skills, unnecessary dependencies, and unrelated refactors.
+4. For research, retain source URLs, attribution, inspection limits, and the original ordering when relevant. Verify redistribution terms before including third-party content. Do not assume a repository license covers linked assets.
+5. Run the offline validator and review the diff:
+
+   ```bash
+   python scripts/validate_repository.py
+   git diff --check
+   ```
+
+   Maintainer tooling requires Python and PyYAML (`python -m pip install PyYAML` if it is not already available). The skills themselves do not depend on Python.
+
+6. Run the relevant evaluation scenarios when possible. Record the agent/version, task, observed result, and remaining gaps. A validation pass is not a behavioral benchmark; mark checks you could not run as unverified.
+7. Update the skill table and usage instructions if adding or renaming a skill, then [open a pull request](https://github.com/AmanSagar0607/NoSlopSkills/pulls).
+
+### What to include in your pull request
+
+- The concrete problem and what changes for the user.
+- The files/skills affected and why the change belongs in this collection.
+- Checks actually performed, useful before/after evidence, and unverified behavior.
+- Attribution and license details for any third-party material.
+
+Use synthetic or redacted examples. Do not include credentials, private logs, customer records, or assets you cannot redistribute. Original contributions are submitted under this repository's MIT license; third-party material must retain its applicable terms and notices.
 
 ## Philosophy
 

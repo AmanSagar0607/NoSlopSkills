@@ -1,0 +1,12 @@
+# Relevant application controls
+
+Choose controls from actual data flows; do not create findings merely because a product lacks an unrelated feature.
+
+- **Identity and sessions:** inspect the established identity provider, session expiration/revocation, cookie/token exposure, recovery, and privilege changes. Keep credentials and secrets out of client bundles and logs. Use supported platform cryptography rather than custom schemes.
+- **Authorization:** determine the authenticated actor on the server. Check each resource/action and ownership/tenant boundary; deny unspecified access. Do not trust client role flags or IDs. Exercise anonymous, wrong-role, wrong-owner, and cross-tenant requests alongside legitimate access. Unpredictable IDs do not replace authorization.
+- **Injection and rendering:** follow untrusted values into queries, commands, HTML, templates, and paths. Use parameterized data APIs and context-appropriate output encoding. Treat raw HTML as a deliberate trust boundary; do not replace safe text rendering with it for styling.
+- **Browser boundaries:** assess CSRF protection for cookie-authenticated state-changing requests, XSS, content policy, CORS, transport, and headers against the framework and deployment model. CORS is not authentication. Do not apply production-only header/cookie changes blindly to development environments.
+- **Outbound requests and uploads:** restrict user-controlled destinations with protections appropriate to DNS/redirect behavior; block unintended internal-resource access. Validate upload size/type/content and storage/serving permissions; avoid executing uploads or trusting names/extensions alone.
+- **Abuse and data:** assess business-rule bypass, concurrent/repeated writes, rate limits, sensitive error output, audit trails, and retention. Check dependency advisories with available tooling and installed versions; triage actual reachability and fixes. Protect encrypted transport/storage through the platform's supported configuration and key handling.
+
+References: OWASP [authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html), [REST security](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html), and [ASVS](https://owasp.org/www-project-application-security-verification-standard/). For Next.js, inspect the installed version's [data security guidance](https://nextjs.org/docs/app/guides/data-security); keep server-only data and authorization at the server boundary.

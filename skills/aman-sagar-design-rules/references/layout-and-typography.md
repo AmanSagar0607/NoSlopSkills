@@ -5,6 +5,7 @@
 - Keep navigation, sidebar, header, and content geometry consistent with neighboring screens. Avoid extra shells that reduce useful space.
 - Design narrow layouts deliberately: wrap or stack actions, give navigation a usable compact form, and preserve reading order. For wide tables, use intentional horizontal scrolling or a task-appropriate alternate view rather than clipped columns.
 - Check long labels, translated text, large values, empty records, and zoom. Use flexible sizing; avoid fixed heights that truncate content.
+- For numeric columns, preserve readable alignment and meaningful units; use tabular numerals when supported and appropriate. Check font fallback/actual loaded weights and mixed-script strings before changing typography to fit idealized samples.
 - Keep the current font unless there is a product reason to change it. Geist is an option for a new system, not a mandatory download.
 - Establish a small type hierarchy with consistent weight, line height, and tracking. Keep body and supporting text readable at the intended density; do not shrink essential content to fit a mockup.
 - Use uppercase sparingly. Retain real heading semantics even when visual sizes differ. Let readable line lengths and content determine width.
