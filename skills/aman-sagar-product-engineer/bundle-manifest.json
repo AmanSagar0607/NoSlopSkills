@@ -1,0 +1,198 @@
+{
+  "source_repository": "https://github.com/AmanSagar0607/NoSlopSkills",
+  "modules": [
+    "aman-sagar-design-rules",
+    "evidence-first-debugging",
+    "product-engineering-orchestrator",
+    "product-requirements",
+    "backend-data-integrity",
+    "application-security-review",
+    "release-readiness"
+  ],
+  "adaptations": [
+    "Source SKILL.md files renamed guide.md and frontmatter removed to prevent nested skill discovery",
+    "Orchestrator routes to sibling bundled guides rather than separately installed skills"
+  ],
+  "files": [
+    {
+      "source": "skills/aman-sagar-design-rules/evals/eval.md",
+      "target": "references/modules/aman-sagar-design-rules/evals/eval.md",
+      "source_sha256_lf": "1da3bd56fff56743a4e599dcb62d54ac2632fa7b8ca45aacc5c4f6470e923549",
+      "bundled_sha256_lf": "1da3bd56fff56743a4e599dcb62d54ac2632fa7b8ca45aacc5c4f6470e923549"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/evals/scenarios.md",
+      "target": "references/modules/aman-sagar-design-rules/evals/scenarios.md",
+      "source_sha256_lf": "ff1b245fc7d1614e53e7a6fc1a25502df90bfeafa5728ed4afb2834ea84308a9",
+      "bundled_sha256_lf": "ff1b245fc7d1614e53e7a6fc1a25502df90bfeafa5728ed4afb2834ea84308a9"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/examples/before-after.md",
+      "target": "references/modules/aman-sagar-design-rules/examples/before-after.md",
+      "source_sha256_lf": "67a66b6ae9442c4e4da6c6119e26518c20c3c0f82c781041066aa92dbe4a12f8",
+      "bundled_sha256_lf": "67a66b6ae9442c4e4da6c6119e26518c20c3c0f82c781041066aa92dbe4a12f8"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/LICENSE.md",
+      "target": "references/modules/aman-sagar-design-rules/LICENSE.md",
+      "source_sha256_lf": "11d352cd7613280d29846452a3ad735ab7465df0fddc1ac239de15de522dcdf8",
+      "bundled_sha256_lf": "11d352cd7613280d29846452a3ad735ab7465df0fddc1ac239de15de522dcdf8"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/references/anti-ui-slop.md",
+      "target": "references/modules/aman-sagar-design-rules/references/anti-ui-slop.md",
+      "source_sha256_lf": "477d46d2978d89f632db9dc4de611de1482645a4e33150a2fc324c740a9e25a2",
+      "bundled_sha256_lf": "477d46d2978d89f632db9dc4de611de1482645a4e33150a2fc324c740a9e25a2"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/references/attribution.md",
+      "target": "references/modules/aman-sagar-design-rules/references/attribution.md",
+      "source_sha256_lf": "f427d8767f06b322e1218d69ae3b97227f6866331188f97a418e5f897a03d735",
+      "bundled_sha256_lf": "f427d8767f06b322e1218d69ae3b97227f6866331188f97a418e5f897a03d735"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/references/design-principles.md",
+      "target": "references/modules/aman-sagar-design-rules/references/design-principles.md",
+      "source_sha256_lf": "95b7ef8d85b12c8bbf359250f437e2b992deb66b1507b5a80fac327bba7952ec",
+      "bundled_sha256_lf": "95b7ef8d85b12c8bbf359250f437e2b992deb66b1507b5a80fac327bba7952ec"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/references/frontend-integrity.md",
+      "target": "references/modules/aman-sagar-design-rules/references/frontend-integrity.md",
+      "source_sha256_lf": "e349d4de4ac03aae746e5e47fae83b83b6c7fccc155f1463fbe1bcd5ff55164d",
+      "bundled_sha256_lf": "e349d4de4ac03aae746e5e47fae83b83b6c7fccc155f1463fbe1bcd5ff55164d"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/references/interaction-and-motion.md",
+      "target": "references/modules/aman-sagar-design-rules/references/interaction-and-motion.md",
+      "source_sha256_lf": "9608ecb57588f4c92809b31e0770905753c3ce7835c9acc424106f42611a3c67",
+      "bundled_sha256_lf": "9608ecb57588f4c92809b31e0770905753c3ce7835c9acc424106f42611a3c67"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/references/layout-and-typography.md",
+      "target": "references/modules/aman-sagar-design-rules/references/layout-and-typography.md",
+      "source_sha256_lf": "af7144ddb5584a3a136c5fd45d44c52d9071f285bcc012dd43ee96cbced4ea69",
+      "bundled_sha256_lf": "af7144ddb5584a3a136c5fd45d44c52d9071f285bcc012dd43ee96cbced4ea69"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/references/modulify-inspired.md",
+      "target": "references/modules/aman-sagar-design-rules/references/modulify-inspired.md",
+      "source_sha256_lf": "4fef821b99614acc080a580cd1eff0f7a3b703970f794c2638638845ea2db69e",
+      "bundled_sha256_lf": "4fef821b99614acc080a580cd1eff0f7a3b703970f794c2638638845ea2db69e"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/references/norrvik-inspired.md",
+      "target": "references/modules/aman-sagar-design-rules/references/norrvik-inspired.md",
+      "source_sha256_lf": "b65fda1ebbbf066ebe84b6cb6441049f471b6dc7e2685858de36b6f40e7409ff",
+      "bundled_sha256_lf": "b65fda1ebbbf066ebe84b6cb6441049f471b6dc7e2685858de36b6f40e7409ff"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/references/review-checklist.md",
+      "target": "references/modules/aman-sagar-design-rules/references/review-checklist.md",
+      "source_sha256_lf": "c3a1ecf56cb512f3c4f72e7f256d282640055fe8285e63bc2399538c27e268b1",
+      "bundled_sha256_lf": "c3a1ecf56cb512f3c4f72e7f256d282640055fe8285e63bc2399538c27e268b1"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/references/work-modes.md",
+      "target": "references/modules/aman-sagar-design-rules/references/work-modes.md",
+      "source_sha256_lf": "c210825e619ff36c6d29d262f9f185179c79ca54f45c36606b20ca7d9a480569",
+      "bundled_sha256_lf": "c210825e619ff36c6d29d262f9f185179c79ca54f45c36606b20ca7d9a480569"
+    },
+    {
+      "source": "skills/aman-sagar-design-rules/SKILL.md",
+      "target": "references/modules/aman-sagar-design-rules/guide.md",
+      "source_sha256_lf": "302047052070b4f0e900c5d7cf8ba6ba3857f4046fa9f92e42202d5e4dda8724",
+      "bundled_sha256_lf": "7634d3721059a430755cfe095ebc9f76bdb028b8c6b09f58e1b3f93e24880c00"
+    },
+    {
+      "source": "skills/evidence-first-debugging/evals/eval.md",
+      "target": "references/modules/evidence-first-debugging/evals/eval.md",
+      "source_sha256_lf": "d6f4848df609db308058e2117be08db860f159f04319895ba1493246e076487a",
+      "bundled_sha256_lf": "d6f4848df609db308058e2117be08db860f159f04319895ba1493246e076487a"
+    },
+    {
+      "source": "skills/evidence-first-debugging/SKILL.md",
+      "target": "references/modules/evidence-first-debugging/guide.md",
+      "source_sha256_lf": "d8a864045f28412353686e7f5dd5654d5d7fd920a76035fc1e774878915ea8cc",
+      "bundled_sha256_lf": "bae0abc6acabcf5c1d13ae7dc0854464e34e91e1f664e5fd1f06d3eaa4c253cf"
+    },
+    {
+      "source": "skills/product-engineering-orchestrator/evals/eval.md",
+      "target": "references/modules/product-engineering-orchestrator/evals/eval.md",
+      "source_sha256_lf": "b2cc2451584ba4e806d7ea149114b6b9aa1cbe9a55443ff85ffdcd2f4e2dcd81",
+      "bundled_sha256_lf": "b2cc2451584ba4e806d7ea149114b6b9aa1cbe9a55443ff85ffdcd2f4e2dcd81"
+    },
+    {
+      "source": "skills/product-engineering-orchestrator/SKILL.md",
+      "target": "references/modules/product-engineering-orchestrator/guide.md",
+      "source_sha256_lf": "4024ceb037c84ffeb5e7bc6a471fedc97d3f93e369e30416a640f88c8ff65bd5",
+      "bundled_sha256_lf": "580577efc03567ff40aaad88942425ec0cd60c150666b15718879d5c8f6cd92f"
+    },
+    {
+      "source": "skills/product-requirements/evals/eval.md",
+      "target": "references/modules/product-requirements/evals/eval.md",
+      "source_sha256_lf": "994663d9802679c652e34658cb9c9d8dd7ab780f9caae8d974935fc32b10b588",
+      "bundled_sha256_lf": "994663d9802679c652e34658cb9c9d8dd7ab780f9caae8d974935fc32b10b588"
+    },
+    {
+      "source": "skills/product-requirements/SKILL.md",
+      "target": "references/modules/product-requirements/guide.md",
+      "source_sha256_lf": "d2b48bc9ca59ab4dcf7cf404396cf3152ee4cf77bc042bcdb4522fe26dabc130",
+      "bundled_sha256_lf": "b8934eeda08edb6041e79e170fd477d38085c2093a8e5dd5cfd21ae1ebae6ed9"
+    },
+    {
+      "source": "skills/backend-data-integrity/evals/eval.md",
+      "target": "references/modules/backend-data-integrity/evals/eval.md",
+      "source_sha256_lf": "8d1761fbe79f69096ac18582bc64660bb4db04ed5c1aa2ad379ff8826bc91e4a",
+      "bundled_sha256_lf": "8d1761fbe79f69096ac18582bc64660bb4db04ed5c1aa2ad379ff8826bc91e4a"
+    },
+    {
+      "source": "skills/backend-data-integrity/references/schema-and-migrations.md",
+      "target": "references/modules/backend-data-integrity/references/schema-and-migrations.md",
+      "source_sha256_lf": "db75e861bd4e73fd1ac836f96b4e37e96dcb37b113ca25ae586731c533dac70b",
+      "bundled_sha256_lf": "db75e861bd4e73fd1ac836f96b4e37e96dcb37b113ca25ae586731c533dac70b"
+    },
+    {
+      "source": "skills/backend-data-integrity/SKILL.md",
+      "target": "references/modules/backend-data-integrity/guide.md",
+      "source_sha256_lf": "d2fccbdbeedecd35ab6f5fc904ea7a7d32c5446c56f1c997650d2df069ba3719",
+      "bundled_sha256_lf": "0ef23a31d73f187c98ebad98b55cbef6d674fdfbd6cac961b94eb5f5f2ee9e20"
+    },
+    {
+      "source": "skills/application-security-review/evals/eval.md",
+      "target": "references/modules/application-security-review/evals/eval.md",
+      "source_sha256_lf": "8a978d4e8e32cc69d586422f0808a0de0cffb2eb6ca952ca45025a31ff376f04",
+      "bundled_sha256_lf": "8a978d4e8e32cc69d586422f0808a0de0cffb2eb6ca952ca45025a31ff376f04"
+    },
+    {
+      "source": "skills/application-security-review/references/control-checks.md",
+      "target": "references/modules/application-security-review/references/control-checks.md",
+      "source_sha256_lf": "2ed92f618a783ab24019ede4668cdaf8f7456a4ae6a9b2cfd1a10b2a51c7a1de",
+      "bundled_sha256_lf": "2ed92f618a783ab24019ede4668cdaf8f7456a4ae6a9b2cfd1a10b2a51c7a1de"
+    },
+    {
+      "source": "skills/application-security-review/SKILL.md",
+      "target": "references/modules/application-security-review/guide.md",
+      "source_sha256_lf": "442356559b9a019e5c58a0138d011d7cee9ac7705944d6dc0ec2eec8c6aee63f",
+      "bundled_sha256_lf": "32bc787c52daa1c7720748f7915f33a016c28a2fcde9a04a0117fadb4f674414"
+    },
+    {
+      "source": "skills/release-readiness/evals/eval.md",
+      "target": "references/modules/release-readiness/evals/eval.md",
+      "source_sha256_lf": "9bf0fd6e90ce4587b1309f447f8833754629c72e5d6f4b98363d86807b56325a",
+      "bundled_sha256_lf": "9bf0fd6e90ce4587b1309f447f8833754629c72e5d6f4b98363d86807b56325a"
+    },
+    {
+      "source": "skills/release-readiness/references/release-gates.md",
+      "target": "references/modules/release-readiness/references/release-gates.md",
+      "source_sha256_lf": "3ce203a44bbb04565c7db7979694f8ee5ce055ad4e8db33d2127191b425da18d",
+      "bundled_sha256_lf": "3ce203a44bbb04565c7db7979694f8ee5ce055ad4e8db33d2127191b425da18d"
+    },
+    {
+      "source": "skills/release-readiness/SKILL.md",
+      "target": "references/modules/release-readiness/guide.md",
+      "source_sha256_lf": "1c6448c9556af4defa35bacb40170380f4e8ff4096cc13aad7ed719c5e2cf258",
+      "bundled_sha256_lf": "9c4635b12bad13f4a724400cce9b8e0543f2d82976a61dcfe574954ebd1f610d"
+    }
+  ]
+}

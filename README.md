@@ -34,6 +34,7 @@ This is an open-source project, and contributions are welcome: new focused skill
 
 | Skill | Purpose |
 | --- | --- |
+| [aman-sagar-product-engineer](skills/aman-sagar-product-engineer/SKILL.md) | One self-contained invocation covering all seven disciplines below, with bundled guides loaded only when needed. |
 | [aman-sagar-design-rules](skills/aman-sagar-design-rules/SKILL.md) | Create, improve, or audit product UI while preserving behavior. Check accessibility and rendered mobile, tablet, and desktop layouts. |
 | [evidence-first-debugging](skills/evidence-first-debugging/SKILL.md) | Reproduce a software bug, trace its cause, make a focused correction, and verify the original symptom and neighboring cases. |
 | [product-engineering-orchestrator](skills/product-engineering-orchestrator/SKILL.md) | Select a proportional workflow and connect requirements, implementation, and verification. |
@@ -43,6 +44,30 @@ This is an open-source project, and contributions are welcome: new focused skill
 | [release-readiness](skills/release-readiness/SKILL.md) | Assess actual quality/test evidence, migrations, recovery, and operational prerequisites before release. |
 
 ### Install and invoke
+
+For one dedicated skill containing all seven workflows, install the combined package directly from GitHub:
+
+```bash
+npx skills add https://github.com/AmanSagar0607/NoSlopSkills --skill aman-sagar-product-engineer
+```
+
+The CLI supports compatible agents including Codex, Claude Code, and Cursor. To target Codex explicitly:
+
+```bash
+npx skills add https://github.com/AmanSagar0607/NoSlopSkills --skill aman-sagar-product-engineer -a codex
+```
+
+In Codex, invoke it with `$aman-sagar-product-engineer Build this feature.` Its guides, examples, profiles, and evaluations are bundled; the seven standalone skills are optional alternatives. For other clients, use their installed-skill invocation or selection interface; exact syntax depends on the client/version.
+
+For an agent without an Agent Skills loader, clone this repository or copy the **entire** `skills/aman-sagar-product-engineer/` folder, including its references. Then ask the agent:
+
+```text
+Read skills/aman-sagar-product-engineer/SKILL.md and follow the relevant bundled guides for this task: [your task].
+```
+
+The package provides portable Markdown instructions, not a universal runtime integration. Installation and behavior depend on the target agent; do not copy only SKILL.md and discard its supporting guides.
+
+To install only the standalone design skill:
 
 ```bash
 npx skills add https://github.com/AmanSagar0607/NoSlopSkills --skill aman-sagar-design-rules -a codex
@@ -65,6 +90,7 @@ The Skills CLI supports project-local installation by default and global install
 In Codex, invoke an installed skill with:
 
 ```text
+$aman-sagar-product-engineer Build this feature using the relevant bundled workflows.
 $aman-sagar-design-rules Improve this settings screen while preserving its behavior.
 $aman-sagar-design-rules Audit this dashboard; report findings without editing.
 $evidence-first-debugging Fix duplicate saves when the network response is slow.
@@ -94,7 +120,7 @@ For a technical/editorial aesthetic and scene-based animation, see the [Norrvik 
 
 The [research catalogue](research/ui-skills-top-100.md) and [JSON data](research/ui-skills-top-100.json) preserve the first 100 entries in the UI Skills directory's default order. These are listed positions, not verified quality ranks. The catalogue records 96 accessible detail pages and 99 original source entrypoints, with gaps explicit. Research decisions: 0 ADOPT, 20 ADAPT, 51 REFERENCE, 29 SKIP.
 
-The 100 researched entries are **not** 100 installed skills. Only the seven skills above are integrated. See the [integration and attribution map](research/integration-map.md). All local instruction content is original; no upstream skill files or assets were copied. Restricted or unverified redistribution terms remain research-only.
+The 100 researched entries are **not** 100 installed skills. The collection provides seven standalone skills and one self-contained combined package. See the [integration and attribution map](research/integration-map.md). All local instruction content is original; no upstream skill files or assets were copied. Restricted or unverified redistribution terms remain research-only.
 
 Evaluation definitions are not proof of successful agent runs. See the audit for the checks actually performed.
 
@@ -105,6 +131,15 @@ python scripts/validate_repository.py
 ```
 
 The skills themselves require no Python runtime; the scripts are maintainer tooling.
+
+When editing a standalone source skill, rebuild its bundled copy and check for drift:
+
+```bash
+python scripts/build_product_engineer.py
+python scripts/build_product_engineer.py --check
+```
+
+Edit the maintained standalone guides, not generated files under `aman-sagar-product-engineer/references/modules/`. The builder records normalized source hashes and adapts the orchestrator to internal links.
 
 ### References and provenance
 
