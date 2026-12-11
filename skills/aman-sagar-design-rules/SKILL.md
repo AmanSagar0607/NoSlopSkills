@@ -23,6 +23,18 @@ For an audit, return evidenced findings and proposed corrections; edit only when
 5. Implement the actual flow with existing data and functionality. Keep markup semantic and changes focused. Do not add dependencies merely for polish.
 6. Run the [final review](references/review-checklist.md), including actual rendered inspection when tools and the app are available. Fix critical issues within scope and recheck affected behavior before declaring completion. Report blocked checks honestly.
 
+## Design decisions
+
+- Use the project's spacing/type/color tokens and existing controls; make the primary task and action clear before adding decoration.
+- Group related information with hierarchy, alignment, and space. Keep cards, gradients, glow, and motion only when they have a clear purpose; preserve justified brand treatments.
+- Use native semantics, visible keyboard focus, and honest data. Implement applicable pending, empty, error, disabled, and success states; never substitute a polished mockup for a working action.
+
+## Examples and acceptance
+
+“Polish this billing toolbar” means align its controls with existing tokens while keeping date filters, URL state, and export behavior intact. It does not authorize replacing the dashboard shell. “Audit this form without editing” means report evidenced issues and focused fixes while leaving source unchanged. More [before/after examples](examples/before-after.md) explain the decisions.
+
+Accept an implementation only when the requested change is delivered, affected behavior still works, and applicable visual/accessibility checks have evidence. Any critical failure must be fixed within scope; unavailable checks remain explicitly unverified. A screenshot alone cannot establish submission, persistence, permissions, or keyboard behavior.
+
 ## Optional work modes
 
 Read [work modes](references/work-modes.md) when requested: Caveman, i-have-adhd, RTK, Context Mode, Anti-Bloat & Code Discipline, Context & Session Continuity, or retrieval quality. These are original operating guidelines, not bundled third-party skills or tools. Never sacrifice correctness, accessibility, or required detail to save tokens.
@@ -46,3 +58,5 @@ For audits, report severity, location, observed problem, user impact, and a focu
 ## Maintainer evaluation
 
 When testing or changing this skill, use [evals/eval.md](evals/eval.md). These scenarios are maintainer checks, not extra work for every UI task.
+
+Original instructions by Aman Sagar, under the [MIT license](LICENSE.md). See [attribution and portability](references/attribution.md) for research provenance and third-party boundaries.
